@@ -93,13 +93,6 @@ An AI app that summarises voice calls and Zoom meetings into short, structured n
 
 **Also:** pandas · NumPy · XGBoost · SHAP · MLflow · DVC · LangChain · ChromaDB · Plotly Dash · Power BI · Render · OpenCV · Matplotlib
 
-## 📈 GitHub activity
-
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=shinaycore&theme=gruvbox&hide_border=true&hide_rank=true&show_icons=true&disable_animations=true" height="165" alt="GitHub stats" />
-  <img src="https://streak-stats.demolab.com/?user=shinaycore&theme=gruvbox&hide_border=true&disable_animations=true" height="165" alt="GitHub streak" />
-</p>
-
 <div align="center">
 
 <sub>🌙 ありがとう! Thanks for stopping by.</sub>
